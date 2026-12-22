@@ -27,6 +27,7 @@ A7-100T through Vivado.
 | `openlane/` | OpenLane 2 config for the sky130 macro |
 | `fpga/` | Arty A7-100T top, UART bridge, constraints, Vivado scripts, host script |
 | `docs/` | Numerics and architecture notes |
+| `learn/` | Six beginner builds that run in the browser (Google Colab) |
 | `scripts/dock.sh` | Runs any command inside the `hpretl/iic-osic-tools` container |
 
 ## Quick start (WSL or Linux with Docker)
