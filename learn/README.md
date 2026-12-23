@@ -4,6 +4,7 @@ Seven days, one small build a day. Days 1 to 6 build the parts, and Day 7 puts t
 
 | Day | You build | You see |
 | --- | --- | --- |
+| Start | [Choose your workload](https://colab.research.google.com/github/ninja3011/raijin/blob/main/learn/workload.ipynb) | Is it the math or the memory that slows you down? |
 | 1 | [A MAC](https://colab.research.google.com/github/ninja3011/raijin/blob/main/learn/day1_mac.ipynb) | Multiply, add, repeat |
 | 2 | [A dot product](https://colab.research.google.com/github/ninja3011/raijin/blob/main/learn/day2_dot_product.ipynb) | Four multiplies at once |
 | 3 | [A golden model](https://colab.research.google.com/github/ninja3011/raijin/blob/main/learn/day3_golden_model.ipynb) | Python finds a bug hidden in the chip |
